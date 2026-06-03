@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Ajnas P | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --bg:#0f172a;
+    --card:#1e293b;
+    --primary:#38bdf8;
+    --text:#f8fafc;
+    --secondary:#94a3b8;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(15,23,42,.95);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.nav-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    font-size:1.4rem;
+    font-weight:700;
+    color:var(--primary);
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--text);
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--primary);
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    width:100%;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.hero span{
+    color:var(--primary);
+}
+
+.hero p{
+    max-width:700px;
+    margin:20px auto;
+    color:var(--secondary);
+    font-size:1.1rem;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:var(--primary);
+    color:#000;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    margin-top:20px;
+}
+
+section{
+    padding:100px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.5rem;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:var(--card);
+    padding:25px;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:var(--primary);
+    margin-bottom:10px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+}
+
+.skill{
+    background:var(--card);
+    padding:10px 18px;
+    border-radius:30px;
+}
+
+.about-text{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    color:var(--secondary);
+    line-height:1.8;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid rgba(255,255,255,.1);
+    color:var(--secondary);
+}
+
+.scrollTop{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:var(--primary);
+    cursor:pointer;
+    display:none;
+    font-size:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.6rem;
+}
+
+.nav-links{
+    gap:12px;
+    font-size:.9rem;
+}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="container nav-content">
+<div class="logo">Ajnas</div>
+
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#interests">Interests</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container hero-content">
+
+<h1>Hi, I'm <span>Mohamed Ajnas P</span></h1>
+
+<p>
+Electrical & Electronics Engineering Diploma Student,
+curious learner, technology enthusiast, and lifelong explorer
+interested in engineering, finance, psychology, critical thinking,
+and understanding how the world works.
+</p>
+
+<a href="#about" class="btn">Explore Portfolio</a>
+
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+
+<h2 class="section-title">About Me</h2>
+
+<p class="about-text">
+I am Mohamed Ajnas P from Kerala, India. I completed my SSLC and
+Plus Two in Bio-Science before pursuing a Diploma in Electrical and
+Electronics Engineering. I enjoy learning across different fields,
+including technology, economics, psychology, statistics, and
+self-improvement. My goal is to continuously grow my knowledge,
+develop practical skills, and create meaningful opportunities for
+my future.
+</p>
+
+</div>
+</section>
+
+<section id="education">
+<div class="container">
+
+<h2 class="section-title">Education</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>SSLC</h3>
+<p>Completed Secondary School Education.</p>
+</div>
+
+<div class="card">
+<h3>Plus Two - Bio Science</h3>
+<p>Studied Biology, Physics, Chemistry and Mathematics.</p>
+</div>
+
+<div class="card">
+<h3>Diploma in EEE</h3>
+<p>Currently pursuing Electrical & Electronics Engineering.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+
+<h2 class="section-title">Skills & Strengths</h2>
+
+<div class="skills">
+<div class="skill">Problem Solving</div>
+<div class="skill">Critical Thinking</div>
+<div class="skill">Continuous Learning</div>
+<div class="skill">Engineering Fundamentals</div>
+<div class="skill">Research Mindset</div>
+<div class="skill">Analytical Thinking</div>
+<div class="skill">Decision Making</div>
+<div class="skill">Adaptability</div>
+</div>
+
+</div>
+</section>
+
+<section id="interests">
+<div class="container">
+
+<h2 class="section-title">Interests & Hobbies</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Technology</h3>
+<p>Engineering, electronics, innovation and future technologies.</p>
+</div>
+
+<div class="card">
+<h3>Finance</h3>
+<p>Investing, economics, money management and financial literacy.</p>
+</div>
+
+<div class="card">
+<h3>Psychology</h3>
+<p>Understanding human behavior and decision making.</p>
+</div>
+
+<div class="card">
+<h3>Sports</h3>
+<p>Badminton, football, volleyball and cricket.</p>
+</div>
+
+<div class="card">
+<h3>Traveling</h3>
+<p>Exploring new places and gaining new experiences.</p>
+</div>
+
+<div class="card">
+<h3>Reading & Anime</h3>
+<p>Learning through books, podcasts and inspiring stories.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="card" style="max-width:600px;margin:auto;text-align:center;">
+<h3>Let's Connect</h3>
+<p>
+Feel free to connect with me for learning,
+collaboration and new opportunities.
+</p>
+
+<br>
+
+<p>Email: your-email@example.com</p>
+<p>Location: Kerala, India</p>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Mohamed Ajnas P | Built with HTML, CSS & JavaScript</p>
+</footer>
+
+<button class="scrollTop" id="scrollTop">↑</button>
+
+<script>
+
+const btn = document.getElementById('scrollTop');
+
+window.addEventListener('scroll', () => {
+    if(window.scrollY > 300){
+        btn.style.display = 'block';
+    }else{
+        btn.style.display = 'none';
+    }
+});
+
+btn.addEventListener('click', () => {
+    window.scrollTo({
+        top:0,
+        behavior:'smooth'
+    });
+});
+
+</script>
+
+</body>
+</html>
